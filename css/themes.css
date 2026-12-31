@@ -1,0 +1,125 @@
+/**
+ * NEW YEAR 2027 — THEME DEFINITIONS & DESIGN TOKENS
+ * 5 Rich Celebration Themes: Royal Gold, Purple Galaxy, Neon Celebration, Midnight Sky, Golden Sunrise.
+ */
+
+:root {
+  /* Default: Purple Galaxy (matches original style1.css palette) */
+  --bg-gradient: linear-gradient(180deg, #090513 0%, #301147 35%, #6a256a 70%, #9d5189 85%, #fdbca3 100%);
+  --sky-top: #090513;
+  --sky-bottom: #964987;
+  --mountain-layer1: #000022;
+  --mountain-layer2: #9d5189;
+  --accent-primary: #ef1cec;
+  --accent-secondary: #00f0ff;
+  --accent-gold: #ffd700;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.85);
+  --text-muted: rgba(255, 255, 255, 0.6);
+  --card-bg: rgba(25, 12, 45, 0.58);
+  --card-border: rgba(239, 28, 236, 0.28);
+  --card-glow: rgba(239, 28, 236, 0.2);
+  --glass-subcard-bg: rgba(255, 255, 255, 0.08);
+  --input-bg: rgba(15, 6, 30, 0.65);
+  --btn-primary-bg: linear-gradient(135deg, #ef1cec 0%, #7928ca 100%);
+  --btn-primary-hover: linear-gradient(135deg, #ff3bfb 0%, #993bfb 100%);
+  --glow-shadow: 0 0 35px rgba(239, 28, 236, 0.5);
+}
+
+/* Theme 1: Royal Gold */
+body.theme-royal-gold {
+  --bg-gradient: linear-gradient(180deg, #050505 0%, #151108 30%, #291e0a 60%, #46330f 85%, #7a5a1a 100%);
+  --sky-top: #050505;
+  --sky-bottom: #46330f;
+  --mountain-layer1: #0a0802;
+  --mountain-layer2: #3d2c0b;
+  --accent-primary: #ffd700;
+  --accent-secondary: #ffe066;
+  --accent-gold: #ffd700;
+  --text-primary: #fffdf5;
+  --text-secondary: rgba(255, 245, 220, 0.88);
+  --text-muted: rgba(255, 235, 190, 0.6);
+  --card-bg: rgba(22, 17, 8, 0.68);
+  --card-border: rgba(255, 215, 0, 0.35);
+  --card-glow: rgba(255, 215, 0, 0.25);
+  --glass-subcard-bg: rgba(255, 215, 0, 0.07);
+  --input-bg: rgba(14, 11, 5, 0.75);
+  --btn-primary-bg: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%);
+  --btn-primary-hover: linear-gradient(135deg, #ffd700 0%, #c5931a 100%);
+  --glow-shadow: 0 0 35px rgba(255, 215, 0, 0.55);
+}
+
+/* Theme 2: Purple Galaxy */
+body.theme-purple-galaxy {
+  --bg-gradient: linear-gradient(180deg, #080318 0%, #1c0836 30%, #3e1259 65%, #7b297b 85%, #d67a9e 100%);
+  --sky-top: #080318;
+  --sky-bottom: #7b297b;
+  --mountain-layer1: #050110;
+  --mountain-layer2: #651f65;
+  --accent-primary: #ef1cec;
+  --accent-secondary: #b388ff;
+  --accent-gold: #ffd700;
+  --card-bg: rgba(25, 10, 48, 0.62);
+  --card-border: rgba(239, 28, 236, 0.32);
+  --card-glow: rgba(239, 28, 236, 0.22);
+  --glow-shadow: 0 0 35px rgba(239, 28, 236, 0.5);
+}
+
+/* Theme 3: Neon Celebration */
+body.theme-neon {
+  --bg-gradient: linear-gradient(180deg, #030712 0%, #0b152d 30%, #0e2747 60%, #0a3d5e 85%, #05668d 100%);
+  --sky-top: #030712;
+  --sky-bottom: #0a3d5e;
+  --mountain-layer1: #020610;
+  --mountain-layer2: #092c48;
+  --accent-primary: #00f0ff;
+  --accent-secondary: #ff0077;
+  --accent-gold: #00ffcc;
+  --text-primary: #ffffff;
+  --text-secondary: rgba(220, 248, 255, 0.88);
+  --text-muted: rgba(180, 235, 250, 0.6);
+  --card-bg: rgba(6, 18, 38, 0.68);
+  --card-border: rgba(0, 240, 255, 0.38);
+  --card-glow: rgba(0, 240, 255, 0.25);
+  --glass-subcard-bg: rgba(0, 240, 255, 0.08);
+  --input-bg: rgba(4, 12, 28, 0.75);
+  --btn-primary-bg: linear-gradient(135deg, #00f0ff 0%, #0077ff 100%);
+  --btn-primary-hover: linear-gradient(135deg, #33f3ff 0%, #1a8cff 100%);
+  --glow-shadow: 0 0 35px rgba(0, 240, 255, 0.6);
+}
+
+/* Theme 4: Midnight Sky */
+body.theme-midnight-sky {
+  --bg-gradient: linear-gradient(180deg, #02040a 0%, #081124 35%, #0f2142 65%, #18335e 85%, #244b82 100%);
+  --sky-top: #02040a;
+  --sky-bottom: #18335e;
+  --mountain-layer1: #010307;
+  --mountain-layer2: #0b1933;
+  --accent-primary: #70a1ff;
+  --accent-secondary: #e0e6ed;
+  --accent-gold: #ffeaa7;
+  --text-primary: #ffffff;
+  --card-bg: rgba(8, 17, 36, 0.65);
+  --card-border: rgba(112, 161, 255, 0.3);
+  --card-glow: rgba(112, 161, 255, 0.2);
+  --btn-primary-bg: linear-gradient(135deg, #4b7bec 0%, #3867d6 100%);
+  --glow-shadow: 0 0 35px rgba(112, 161, 255, 0.45);
+}
+
+/* Theme 5: Golden Sunrise */
+body.theme-golden-sunrise {
+  --bg-gradient: linear-gradient(180deg, #12081f 0%, #2f1035 30%, #681f44 60%, #b84339 85%, #f39c12 100%);
+  --sky-top: #12081f;
+  --sky-bottom: #b84339;
+  --mountain-layer1: #090310;
+  --mountain-layer2: #521835;
+  --accent-primary: #ff763b;
+  --accent-secondary: #ffd32a;
+  --accent-gold: #ffbe1a;
+  --card-bg: rgba(35, 14, 28, 0.66);
+  --card-border: rgba(255, 118, 59, 0.35);
+  --card-glow: rgba(255, 118, 59, 0.22);
+  --btn-primary-bg: linear-gradient(135deg, #ff763b 0%, #e040fb 100%);
+  --glow-shadow: 0 0 35px rgba(255, 118, 59, 0.5);
+}
+
